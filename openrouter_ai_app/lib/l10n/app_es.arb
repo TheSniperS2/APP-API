@@ -1,0 +1,32 @@
+{
+  "@@locale": "es",
+  "appTitle": "OpenRouter IA",
+  "appSubtitle": "Consulta una IA gratuita desde una app Flutter simple.",
+  "languageLabel": "Idioma",
+  "spanish": "Español",
+  "english": "Inglés",
+  "apiKeyLabel": "API Key de OpenRouter",
+  "apiKeyHint": "Pega tu clave aquí",
+  "showApiKey": "Mostrar API Key",
+  "hideApiKey": "Ocultar API Key",
+  "promptLabel": "Pregunta o instrucción",
+  "promptHint": "Escribe lo que quieres preguntarle a la IA",
+  "sendButton": "Enviar a IA",
+  "loadingMessage": "Generando respuesta...",
+  "responseTitle": "Respuesta",
+  "emptyResponse": "La respuesta aparecerá aquí.",
+  "apiKeyRequired": "Ingresa tu API Key para continuar.",
+  "promptRequired": "Escribe una pregunta o instrucción.",
+  "networkError": "No se pudo conectar con OpenRouter. Revisa tu conexión.",
+  "invalidResponse": "OpenRouter respondió, pero no se encontró texto en la respuesta.",
+  "httpError": "OpenRouter devolvió un error ({statusCode}).",
+  "@httpError": {
+    "placeholders": {
+      "statusCode": {
+        "type": "int"
+      }
+    }
+  },
+  "modelLabel": "Modelo gratuito",
+  "modelValue": "openrouter/free"
+}
