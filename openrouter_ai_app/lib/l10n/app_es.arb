@@ -1,7 +1,7 @@
 {
   "@@locale": "es",
   "appTitle": "OpenRouter IA",
-  "appSubtitle": "Consulta una IA gratuita desde una app Flutter simple.",
+  "appSubtitle": "Consulta una IA gratuita con parámetros avanzados.",
   "languageLabel": "Idioma",
   "spanish": "Español",
   "english": "Inglés",
@@ -9,8 +9,20 @@
   "apiKeyHint": "Pega tu clave aquí",
   "showApiKey": "Mostrar API Key",
   "hideApiKey": "Ocultar API Key",
-  "promptLabel": "Pregunta o instrucción",
+  "modelLabel": "Modelo de OpenRouter",
+  "modelHint": "Ej: openrouter/free",
+  "modelRequired": "Ingresa el modelo de OpenRouter para continuar.",
+  "systemPromptLabel": "Prompt de sistema",
+  "systemPromptHint": "Define el rol o comportamiento de la IA",
+  "defaultSystemPrompt": "Responde siempre en español, con claridad y usando Markdown cuando ayude.",
+  "promptLabel": "Prompt de usuario",
   "promptHint": "Escribe lo que quieres preguntarle a la IA",
+  "defaultUserPrompt": "Explica brevemente qué es OpenRouter.",
+  "advancedSettingsTitle": "Parámetros avanzados",
+  "temperatureLabel": "Temperature",
+  "topPLabel": "Top P",
+  "topKLabel": "Top K",
+  "maxTokensLabel": "Máximo de tokens",
   "sendButton": "Enviar a IA",
   "loadingMessage": "Generando respuesta...",
   "responseTitle": "Respuesta",
@@ -20,6 +32,7 @@
   "networkError": "No se pudo conectar con OpenRouter. Revisa tu conexión.",
   "invalidResponse": "OpenRouter respondió, pero no se encontró texto en la respuesta.",
   "httpError": "OpenRouter devolvió un error ({statusCode}).",
+  "rateLimitError": "OpenRouter devolvió 429: se alcanzó el límite de uso. Espera unos minutos o prueba otro modelo gratuito.",
   "@httpError": {
     "placeholders": {
       "statusCode": {
@@ -27,6 +40,6 @@
       }
     }
   },
-  "modelLabel": "Modelo gratuito",
-  "modelValue": "openrouter/free"
+  "modelInfoLabel": "Modelo actual",
+  "markdownInfo": "La respuesta se muestra con formato Markdown."
 }

@@ -107,7 +107,7 @@ abstract class AppLocalizations {
   /// No description provided for @appSubtitle.
   ///
   /// In es, this message translates to:
-  /// **'Consulta una IA gratuita desde una app Flutter simple.'**
+  /// **'Consulta una IA gratuita con parámetros avanzados.'**
   String get appSubtitle;
 
   /// No description provided for @languageLabel.
@@ -152,10 +152,46 @@ abstract class AppLocalizations {
   /// **'Ocultar API Key'**
   String get hideApiKey;
 
+  /// No description provided for @modelLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Modelo de OpenRouter'**
+  String get modelLabel;
+
+  /// No description provided for @modelHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Ej: openrouter/free'**
+  String get modelHint;
+
+  /// No description provided for @modelRequired.
+  ///
+  /// In es, this message translates to:
+  /// **'Ingresa el modelo de OpenRouter para continuar.'**
+  String get modelRequired;
+
+  /// No description provided for @systemPromptLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Prompt de sistema'**
+  String get systemPromptLabel;
+
+  /// No description provided for @systemPromptHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Define el rol o comportamiento de la IA'**
+  String get systemPromptHint;
+
+  /// No description provided for @defaultSystemPrompt.
+  ///
+  /// In es, this message translates to:
+  /// **'Responde siempre en español, con claridad y usando Markdown cuando ayude.'**
+  String get defaultSystemPrompt;
+
   /// No description provided for @promptLabel.
   ///
   /// In es, this message translates to:
-  /// **'Pregunta o instrucción'**
+  /// **'Prompt de usuario'**
   String get promptLabel;
 
   /// No description provided for @promptHint.
@@ -163,6 +199,42 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Escribe lo que quieres preguntarle a la IA'**
   String get promptHint;
+
+  /// No description provided for @defaultUserPrompt.
+  ///
+  /// In es, this message translates to:
+  /// **'Explica brevemente qué es OpenRouter.'**
+  String get defaultUserPrompt;
+
+  /// No description provided for @advancedSettingsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Parámetros avanzados'**
+  String get advancedSettingsTitle;
+
+  /// No description provided for @temperatureLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Temperature'**
+  String get temperatureLabel;
+
+  /// No description provided for @topPLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Top P'**
+  String get topPLabel;
+
+  /// No description provided for @topKLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Top K'**
+  String get topKLabel;
+
+  /// No description provided for @maxTokensLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Máximo de tokens'**
+  String get maxTokensLabel;
 
   /// No description provided for @sendButton.
   ///
@@ -218,17 +290,23 @@ abstract class AppLocalizations {
   /// **'OpenRouter devolvió un error ({statusCode}).'**
   String httpError(int statusCode);
 
-  /// No description provided for @modelLabel.
+  /// No description provided for @rateLimitError.
   ///
   /// In es, this message translates to:
-  /// **'Modelo gratuito'**
-  String get modelLabel;
+  /// **'OpenRouter devolvió 429: se alcanzó el límite de uso. Espera unos minutos o prueba otro modelo gratuito.'**
+  String get rateLimitError;
 
-  /// No description provided for @modelValue.
+  /// No description provided for @modelInfoLabel.
   ///
   /// In es, this message translates to:
-  /// **'openrouter/free'**
-  String get modelValue;
+  /// **'Modelo actual'**
+  String get modelInfoLabel;
+
+  /// No description provided for @markdownInfo.
+  ///
+  /// In es, this message translates to:
+  /// **'La respuesta se muestra con formato Markdown.'**
+  String get markdownInfo;
 }
 
 class _AppLocalizationsDelegate

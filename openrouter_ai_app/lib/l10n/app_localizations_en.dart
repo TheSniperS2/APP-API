@@ -12,7 +12,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get appTitle => 'OpenRouter AI';
 
   @override
-  String get appSubtitle => 'Ask a free AI model from a simple Flutter app.';
+  String get appSubtitle => 'Ask a free AI model with advanced parameters.';
 
   @override
   String get languageLabel => 'Language';
@@ -36,10 +36,47 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hideApiKey => 'Hide API Key';
 
   @override
-  String get promptLabel => 'Question or instruction';
+  String get modelLabel => 'OpenRouter model';
+
+  @override
+  String get modelHint => 'Example: openrouter/free';
+
+  @override
+  String get modelRequired => 'Enter the OpenRouter model to continue.';
+
+  @override
+  String get systemPromptLabel => 'System prompt';
+
+  @override
+  String get systemPromptHint => 'Define the AI role or behavior';
+
+  @override
+  String get defaultSystemPrompt =>
+      'Always answer in English, clearly, and use Markdown when helpful.';
+
+  @override
+  String get promptLabel => 'User prompt';
 
   @override
   String get promptHint => 'Write what you want to ask the AI';
+
+  @override
+  String get defaultUserPrompt => 'Briefly explain what OpenRouter is.';
+
+  @override
+  String get advancedSettingsTitle => 'Advanced parameters';
+
+  @override
+  String get temperatureLabel => 'Temperature';
+
+  @override
+  String get topPLabel => 'Top P';
+
+  @override
+  String get topKLabel => 'Top K';
+
+  @override
+  String get maxTokensLabel => 'Max tokens';
 
   @override
   String get sendButton => 'Send to AI';
@@ -73,8 +110,12 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get modelLabel => 'Free model';
+  String get rateLimitError =>
+      'OpenRouter returned 429: the usage limit was reached. Wait a few minutes or try another free model.';
 
   @override
-  String get modelValue => 'openrouter/free';
+  String get modelInfoLabel => 'Current model';
+
+  @override
+  String get markdownInfo => 'The response is rendered as Markdown.';
 }

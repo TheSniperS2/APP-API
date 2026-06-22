@@ -13,7 +13,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appSubtitle =>
-      'Consulta una IA gratuita desde una app Flutter simple.';
+      'Consulta una IA gratuita con parámetros avanzados.';
 
   @override
   String get languageLabel => 'Idioma';
@@ -37,10 +37,47 @@ class AppLocalizationsEs extends AppLocalizations {
   String get hideApiKey => 'Ocultar API Key';
 
   @override
-  String get promptLabel => 'Pregunta o instrucción';
+  String get modelLabel => 'Modelo de OpenRouter';
+
+  @override
+  String get modelHint => 'Ej: openrouter/free';
+
+  @override
+  String get modelRequired => 'Ingresa el modelo de OpenRouter para continuar.';
+
+  @override
+  String get systemPromptLabel => 'Prompt de sistema';
+
+  @override
+  String get systemPromptHint => 'Define el rol o comportamiento de la IA';
+
+  @override
+  String get defaultSystemPrompt =>
+      'Responde siempre en español, con claridad y usando Markdown cuando ayude.';
+
+  @override
+  String get promptLabel => 'Prompt de usuario';
 
   @override
   String get promptHint => 'Escribe lo que quieres preguntarle a la IA';
+
+  @override
+  String get defaultUserPrompt => 'Explica brevemente qué es OpenRouter.';
+
+  @override
+  String get advancedSettingsTitle => 'Parámetros avanzados';
+
+  @override
+  String get temperatureLabel => 'Temperature';
+
+  @override
+  String get topPLabel => 'Top P';
+
+  @override
+  String get topKLabel => 'Top K';
+
+  @override
+  String get maxTokensLabel => 'Máximo de tokens';
 
   @override
   String get sendButton => 'Enviar a IA';
@@ -74,8 +111,12 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get modelLabel => 'Modelo gratuito';
+  String get rateLimitError =>
+      'OpenRouter devolvió 429: se alcanzó el límite de uso. Espera unos minutos o prueba otro modelo gratuito.';
 
   @override
-  String get modelValue => 'openrouter/free';
+  String get modelInfoLabel => 'Modelo actual';
+
+  @override
+  String get markdownInfo => 'La respuesta se muestra con formato Markdown.';
 }

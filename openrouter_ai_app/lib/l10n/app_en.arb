@@ -1,7 +1,7 @@
 {
   "@@locale": "en",
   "appTitle": "OpenRouter AI",
-  "appSubtitle": "Ask a free AI model from a simple Flutter app.",
+  "appSubtitle": "Ask a free AI model with advanced parameters.",
   "languageLabel": "Language",
   "spanish": "Spanish",
   "english": "English",
@@ -9,8 +9,20 @@
   "apiKeyHint": "Paste your key here",
   "showApiKey": "Show API Key",
   "hideApiKey": "Hide API Key",
-  "promptLabel": "Question or instruction",
+  "modelLabel": "OpenRouter model",
+  "modelHint": "Example: openrouter/free",
+  "modelRequired": "Enter the OpenRouter model to continue.",
+  "systemPromptLabel": "System prompt",
+  "systemPromptHint": "Define the AI role or behavior",
+  "defaultSystemPrompt": "Always answer in English, clearly, and use Markdown when helpful.",
+  "promptLabel": "User prompt",
   "promptHint": "Write what you want to ask the AI",
+  "defaultUserPrompt": "Briefly explain what OpenRouter is.",
+  "advancedSettingsTitle": "Advanced parameters",
+  "temperatureLabel": "Temperature",
+  "topPLabel": "Top P",
+  "topKLabel": "Top K",
+  "maxTokensLabel": "Max tokens",
   "sendButton": "Send to AI",
   "loadingMessage": "Generating response...",
   "responseTitle": "Response",
@@ -20,6 +32,7 @@
   "networkError": "Could not connect to OpenRouter. Check your connection.",
   "invalidResponse": "OpenRouter replied, but no text was found in the response.",
   "httpError": "OpenRouter returned an error ({statusCode}).",
+  "rateLimitError": "OpenRouter returned 429: the usage limit was reached. Wait a few minutes or try another free model.",
   "@httpError": {
     "placeholders": {
       "statusCode": {
@@ -27,6 +40,6 @@
       }
     }
   },
-  "modelLabel": "Free model",
-  "modelValue": "openrouter/free"
+  "modelInfoLabel": "Current model",
+  "markdownInfo": "The response is rendered as Markdown."
 }
